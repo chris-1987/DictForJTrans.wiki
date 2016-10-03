@@ -4,7 +4,11 @@
 
 # 索引查找（前端）
 ## 参考原型
-1. 
+1. 海词词典，"http://dict.cn/jp/".
+2. 沪江小D，"http://dict.hjenglish.com/jp/".
+3. コトバンク，"https://kotobank.jp/".
+4. weblio辞書，"http://www.weblio.jp/".
+5. goo辞書， "http://dictionary.goo.ne.jp/".
 
 ## 参考文献
 
