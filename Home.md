@@ -19,5 +19,5 @@
 
 
 # 常用网站
-1. Search Engine Land, "searchengineland.com".
+1. Search Engine Land, "http://searchengineland.com".
 
