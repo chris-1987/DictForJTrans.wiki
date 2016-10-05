@@ -1,6 +1,10 @@
 # 索引构造
+##倒排索引（BTree? natural candidate that supports dynamic update)
+##后缀索引（FMIndex? internal, external, distributed, and cache-optimized)
 
 # 索引查找（后端）
+## exact, approximate
+## forward, backward, intermediate
 
 # 索引查找（前端）
 ## 参考原型
