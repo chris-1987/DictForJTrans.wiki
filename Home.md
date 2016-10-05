@@ -1,6 +1,6 @@
 # 索引构造
-##倒排索引（BTree? natural candidate that supports dynamic update)
-##后缀索引（FMIndex? internal, external, distributed, and cache-optimized)
+##倒排索引（structured data, BTree? natural candidate that supports dynamic update)
+##后缀索引（unstructured data, FMIndex? internal, external, distributed, and cache-optimized)
 
 # 索引查找（后端）
 ## exact, approximate
