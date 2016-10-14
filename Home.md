@@ -27,7 +27,7 @@
 
 3. 日文分词，"JAPANESE TOKENIZATION – TOOLS AND TRIALS", http://www.mollydesjardin.com/blog/japanese-tokenization-tools-and-trials.
 
-
+4. 权重函数，"TF-IDF（term frequency–inverse document frequency）", http://www.xuebuyuan.com/2196391.html.
 # 常用网站
 1. Search Engine Land, "http://searchengineland.com".
 
