@@ -14,13 +14,15 @@
 4. weblio辞書，"http://www.weblio.jp/".
 5. goo辞書， "http://dictionary.goo.ne.jp/".
 
-## 参考文献
 
+# 查询
+## 自动补全
 
+## 建议查询
 
+## 即时搜索
 
-# 查询建议
-## 参考资料
+# 参考资料
 1. 自动补全、建议查询，"How Google Instant’s Autocomplete Suggestions Work", http://searchengineland.com/how-google-instant-autocomplete-suggestions-work-62592.
 
 2. 即时搜索，"Google Instant Search: The Complete User’s Guide", http://searchengineland.com/google-instant-complete-users-guide-50136.
@@ -28,6 +30,9 @@
 3. 日文分词，"JAPANESE TOKENIZATION – TOOLS AND TRIALS", http://www.mollydesjardin.com/blog/japanese-tokenization-tools-and-trials.
 
 4. 词频权重函数，"TF-IDF（term frequency–inverse document frequency）", http://www.xuebuyuan.com/2196391.html.
+
+5. 谷歌搜索引擎体系结构，"The anatomy of a large-scale hypertextual web search engine", http://infolab.stanford.edu/pub/papers/google.pdf.
+
 # 常用网站
 1. Search Engine Land, "http://searchengineland.com".
 
