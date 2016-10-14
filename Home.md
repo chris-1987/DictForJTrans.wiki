@@ -20,10 +20,12 @@
 
 
 # 查询建议
-## 参考文献
+## 参考资料
 1. "How Google Instant’s Autocomplete Suggestions Work", http://searchengineland.com/how-google-instant-autocomplete-suggestions-work-62592.
 
 2. "Google Instant Search: The Complete User’s Guide", http://searchengineland.com/google-instant-complete-users-guide-50136.
+
+3. "JAPANESE TOKENIZATION – TOOLS AND TRIALS", http://www.mollydesjardin.com/blog/japanese-tokenization-tools-and-trials.
 
 
 # 常用网站
