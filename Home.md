@@ -34,6 +34,9 @@
 5. 谷歌搜索引擎体系结构，"The anatomy of a large-scale hypertextual web search engine", http://infolab.stanford.edu/pub/papers/google.pdf.
 
 6. 页面评级， "The PageRank Citation Ranking: Bringing Order to the Web", http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf.
+
+7. Information retrievial for CJK languages, "ACM Transactions on Asian Language Information Processing".
+
 # 常用网站
 1. Search Engine Land, "http://searchengineland.com".
 
