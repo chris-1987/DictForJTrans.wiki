@@ -39,4 +39,5 @@
 
 # 常用网站
 1. Search Engine Land, "http://searchengineland.com".
-2. 我爱自然语言处理，http://www.52nlp.cn/%E6%97%A5%E6%96%87%E5%88%86%E8%AF%8D%E5%99%A8-mecab-%E6%96%87%E6%A1%A3
+2. 我爱自然语言处理，http://www.52nlp.cn/%E6%97%A5%E6%96%87%E5%88%86%E8%AF%8D%E5%99%A8-mecab-%E6%96%87%E6%A1%A3.
+3. 検索エンジンはいかにして動くのか？（執筆のは検索エンジン自作入門の作者である）,http://gihyo.jp/dev/serial/01/search-engine.
