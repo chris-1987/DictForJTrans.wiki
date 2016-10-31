@@ -42,3 +42,4 @@
 2. 我爱自然语言处理，http://www.52nlp.cn/%E6%97%A5%E6%96%87%E5%88%86%E8%AF%8D%E5%99%A8-mecab-%E6%96%87%E6%A1%A3.
 3. 検索エンジンはいかにして動くのか？（執筆のは検索エンジン自作入門の作者である）,http://gihyo.jp/dev/serial/01/search-engine.
 4. lucene, "http://www.open-open.com/doc/view/3d5d91684e4f4a0caaff13583059c94e".
+5. japanese linguistics in lucene (slide share), "http://www.slideshare.net/lucenerevolution/japanese-linguistics-in-lucene-and-solr".
