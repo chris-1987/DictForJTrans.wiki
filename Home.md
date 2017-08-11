@@ -50,5 +50,5 @@
 
 
 
-# 问题解答
+# 开发笔记
 1. android之fragment的两种使用方式（add和replace方式切换）, http://blog.csdn.net/gsw333/article/details/51858524
