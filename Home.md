@@ -47,3 +47,8 @@
 3. 検索エンジンはいかにして動くのか？（執筆のは検索エンジン自作入門の作者である）,http://gihyo.jp/dev/serial/01/search-engine.
 4. lucene, "http://www.open-open.com/doc/view/3d5d91684e4f4a0caaff13583059c94e".
 5. japanese linguistics in lucene (slide share), "http://www.slideshare.net/lucenerevolution/japanese-linguistics-in-lucene-and-solr".
+
+
+
+# 问题解答
+1. android之fragment的两种使用方式（add和replace方式切换）, http://blog.csdn.net/gsw333/article/details/51858524
