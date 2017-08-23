@@ -3,4 +3,4 @@
 3. http基础知识，http://www.jianshu.com/p/e544b7a76dac
 4. runOnUiThread vs asyncThread vs handler, http://www.cnblogs.com/wanqieddy/p/4153203.html
 5. dagger2简介, http://www.jianshu.com/p/39d1df6c877d
-6. mvc vs mvp, http://kaedea.com/2015/10/11/android-mvp-pattern/
+6. mvp vs mvc (login demo), http://kaedea.com/2015/10/11/android-mvp-pattern/
