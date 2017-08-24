@@ -6,3 +6,4 @@
 6. mvp vs mvc (login demo), http://kaedea.com/2015/10/11/android-mvp-pattern/
 7. butter knife (annotation for view), http://www.jianshu.com/p/9ad21e548b69
 8. GSON使用指南, http://www.jianshu.com/p/3108f1e44155
+9. android动画效果， http://blog.csdn.net/sun6255028/article/details/6735025
